@@ -1,0 +1,2460 @@
+{
+ "meta": {
+  "n_questions": 40,
+  "n_chunks": 2097,
+  "pool": 50,
+  "embedder": "lsa-256",
+  "reranker": "ltr",
+  "split": "test"
+ },
+ "results": [
+  {
+   "mode": "bm25",
+   "latency_ms": 0.17699972499940486,
+   "recall@5": 0.6291666666666667,
+   "recall@10": 0.6875,
+   "hit@1": 0.3,
+   "hit@5": 0.675,
+   "mrr@10": 0.4625,
+   "ndcg@10": 0.508682310215819,
+   "per_question": [
+    {
+     "qid": "q002",
+     "question": "parse a JSON string into a Python dict",
+     "top3": [
+      "json.JSONDecoder",
+      "json.loads",
+      "json.load"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.6309297535714575
+    },
+    {
+     "qid": "q004",
+     "question": "find all files matching a wildcard pattern recursively in a folder",
+     "top3": [
+      "glob.translate",
+      "glob.glob",
+      "glob.iglob"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.6797310500037655
+    },
+    {
+     "qid": "q006",
+     "question": "delete a directory tree including everything inside it",
+     "top3": [
+      "tempfile.TemporaryDirectory",
+      "zipfile.ZipFile.mkdir",
+      "os.walk"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.125,
+     "ndcg@10": 0.31546487678572877
+    },
+    {
+     "qid": "q008",
+     "question": "run a shell command and capture its output",
+     "top3": [
+      "subprocess",
+      "subprocess.run",
+      "subprocess.CompletedProcess"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.6052602440527057
+    },
+    {
+     "qid": "q010",
+     "question": "get an environment variable with a default value",
+     "top3": [
+      "time.tzset",
+      "os.putenv",
+      "os.getenvb"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.25,
+     "ndcg@10": 0.43067655807339306
+    },
+    {
+     "qid": "q012",
+     "question": "check whether a path exists",
+     "top3": [
+      "os.path.exists",
+      "os.path.lexists",
+      "pathlib.Path.touch"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q014",
+     "question": "count how many times each item appears in a list",
+     "top3": [
+      "collections.UserList.count",
+      "collections.Counter.elements",
+      "csv.Sniffer.sniff"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.25,
+     "ndcg@10": 0.43067655807339306
+    },
+    {
+     "qid": "q016",
+     "question": "double ended queue with fast appends and pops from both sides",
+     "top3": [
+      "collections.deque.append",
+      "socket.SocketType.shutdown",
+      "collections.UserList.append"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q018",
+     "question": "cache the results of an expensive function call",
+     "top3": [
+      "functools.cache",
+      "functools.lru_cache",
+      "platform.uname_result"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q020",
+     "question": "keep the original function name and docstring when writing a decorator",
+     "top3": [
+      "functools.wraps",
+      "functools.singledispatch",
+      "functools.update_wrapper"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q022",
+     "question": "iterate over consecutive pairs or group items by a key",
+     "top3": [
+      "itertools.groupby",
+      "weakref.WeakKeyDictionary.update",
+      "weakref.WeakKeyDictionary.items"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.6131471927654584
+    },
+    {
+     "qid": "q024",
+     "question": "format a date as a string like 2024-01-31",
+     "top3": [
+      "time.strptime",
+      "time.strftime",
+      "datetime.date.strftime"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "ndcg@10": 0.5437713091520254
+    },
+    {
+     "qid": "q026",
+     "question": "difference between two dates in days",
+     "top3": [
+      "datetime.timedelta",
+      "datetime.date",
+      "datetime.date.isoweekday"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q028",
+     "question": "measure elapsed time precisely for benchmarking",
+     "top3": [
+      "os.times_result",
+      "time.perf_counter",
+      "os.times"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.6309297535714575
+    },
+    {
+     "qid": "q030",
+     "question": "find every match of a regex in a string",
+     "top3": [
+      "difflib.SequenceMatcher.find_longest_match",
+      "warnings.filterwarnings",
+      "re"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.5,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.125,
+     "ndcg@10": 0.19342640361727081
+    },
+    {
+     "qid": "q032",
+     "question": "generate a cryptographically secure random token for a password reset link",
+     "top3": [
+      "secrets",
+      "secrets.token_urlsafe",
+      "secrets.token_hex"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.6934264036172708
+    },
+    {
+     "qid": "q034",
+     "question": "shuffle a list in place",
+     "top3": [
+      "random.shuffle",
+      "random.Random.shuffle",
+      "collections.UserList.reverse"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q036",
+     "question": "verify a message signature with a secret key",
+     "top3": [
+      "enum.verify",
+      "secrets.randbits",
+      "hmac"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.25,
+     "ndcg@10": 0.2640681225725909
+    },
+    {
+     "qid": "q038",
+     "question": "generate a unique identifier",
+     "top3": [
+      "threading.get_native_id",
+      "threading.get_ident",
+      "enum.unique"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q040",
+     "question": "standard deviation of a sample",
+     "top3": [
+      "statistics.NormalDist.samples",
+      "statistics",
+      "random.normalvariate"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q042",
+     "question": "binary search to insert into a sorted list keeping it sorted",
+     "top3": [
+      "bisect.insort",
+      "bisect.insort_left",
+      "bisect.insort_right"
+     ],
+     "recall@5": 0.6666666666666666,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.8710785440003369
+    },
+    {
+     "qid": "q044",
+     "question": "make a deep copy of a nested object",
+     "top3": [
+      "copy",
+      "copy.deepcopy",
+      "hmac.HMAC.copy"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.6309297535714575
+    },
+    {
+     "qid": "q046",
+     "question": "write rows to a CSV file",
+     "top3": [
+      "csv.reader",
+      "csv.writer",
+      "csv"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.6309297535714575
+    },
+    {
+     "qid": "q048",
+     "question": "log messages to a file with timestamps",
+     "top3": [
+      "logging.LogRecord.getMessage",
+      "logging.handlers.NTEventLogHandler.getMessageID",
+      "datetime.datetime.timestamp"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q050",
+     "question": "run a function in a background thread",
+     "top3": [
+      "asyncio._get_running_loop",
+      "threading.Thread.is_alive",
+      "asyncio._set_running_loop"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q052",
+     "question": "thread-safe queue between producer and consumer threads",
+     "top3": [
+      "asyncio.Queue",
+      "queue",
+      "argparse.Action"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q054",
+     "question": "run several coroutines concurrently and wait for all of them",
+     "top3": [
+      "concurrent.futures.Executor.shutdown",
+      "asyncio.run_coroutine_threadsafe",
+      "concurrent.futures.ProcessPoolExecutor.shutdown"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q056",
+     "question": "run an async main function from synchronous code",
+     "top3": [
+      "asyncio.Runner",
+      "asyncio.run",
+      "uuid.main"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.6309297535714575
+    },
+    {
+     "qid": "q058",
+     "question": "temporary directory for tests",
+     "top3": [
+      "tempfile.TemporaryDirectory",
+      "tempfile.SpooledTemporaryFile.seekable",
+      "tempfile.gettempprefixb"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.8503449055347546
+    },
+    {
+     "qid": "q060",
+     "question": "extract all files from a zip archive",
+     "top3": [
+      "zipfile.ZipFile.extract",
+      "zipfile.ZipFile.extractall",
+      "shutil.unpack_archive"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.6309297535714575
+    },
+    {
+     "qid": "q062",
+     "question": "pack integers into bytes in a binary format",
+     "top3": [
+      "struct.pack",
+      "struct.Struct.pack",
+      "socket.inet_ntoa"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q064",
+     "question": "find the closest matching string from a list of words",
+     "top3": [
+      "difflib.get_close_matches",
+      "difflib.SequenceMatcher.find_longest_match",
+      "re"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q066",
+     "question": "remove common leading whitespace from a multiline string",
+     "top3": [
+      "textwrap.dedent",
+      "string.capwords",
+      "os.path.commonprefix"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q068",
+     "question": "insert many rows into sqlite efficiently",
+     "top3": [
+      "sqlite3.Row.keys",
+      "sqlite3",
+      "sqlite3.Cursor.fetchall"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q070",
+     "question": "split a URL into scheme, host, path and query",
+     "top3": [
+      "urllib.parse.SplitResult",
+      "urllib.parse.SplitResultBytes",
+      "urllib.parse.urlsplit"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "ndcg@10": 0.5706417189553201
+    },
+    {
+     "qid": "q072",
+     "question": "open a TCP connection to a server",
+     "top3": [
+      "asyncio.Server.close",
+      "asyncio.AbstractServer.close",
+      "asyncio.Server.wait_closed"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q074",
+     "question": "suppress a specific exception in a with block",
+     "top3": [
+      "contextlib.suppress",
+      "traceback.TracebackException",
+      "queue.SimpleQueue.get"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q076",
+     "question": "define a class that just holds data with auto generated __init__",
+     "top3": [
+      "logging.setLoggerClass",
+      "enum.auto",
+      "dataclasses.dataclass"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "ndcg@10": 0.5
+    },
+    {
+     "qid": "q078",
+     "question": "define a set of named constants",
+     "top3": [
+      "logging.setLoggerClass",
+      "threading.Thread.setName",
+      "socket"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q080",
+     "question": "which operating system is the program running on",
+     "top3": [
+      "pathlib",
+      "asyncio.run",
+      "random.SystemRandom"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    }
+   ]
+  },
+  {
+   "mode": "dense",
+   "latency_ms": 1.294377975000316,
+   "recall@5": 0.4541666666666667,
+   "recall@10": 0.5291666666666667,
+   "hit@1": 0.2,
+   "hit@5": 0.5,
+   "mrr@10": 0.2960714285714286,
+   "ndcg@10": 0.34417709823932474,
+   "per_question": [
+    {
+     "qid": "q002",
+     "question": "parse a JSON string into a Python dict",
+     "top3": [
+      "json.JSONDecoder",
+      "json.loads",
+      "json.JSONDecoder.raw_decode"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.6309297535714575
+    },
+    {
+     "qid": "q004",
+     "question": "find all files matching a wildcard pattern recursively in a folder",
+     "top3": [
+      "re.match",
+      "re.search",
+      "re.fullmatch"
+     ],
+     "recall@5": 0.6666666666666666,
+     "recall@10": 0.6666666666666666,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.25,
+     "ndcg@10": 0.38364913903790027
+    },
+    {
+     "qid": "q006",
+     "question": "delete a directory tree including everything inside it",
+     "top3": [
+      "tempfile.TemporaryDirectory",
+      "tempfile.mkdtemp",
+      "pathlib.Path.rmdir"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q008",
+     "question": "run a shell command and capture its output",
+     "top3": [
+      "subprocess",
+      "subprocess.getoutput",
+      "subprocess.CompletedProcess"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.2,
+     "ndcg@10": 0.4415801103577823
+    },
+    {
+     "qid": "q010",
+     "question": "get an environment variable with a default value",
+     "top3": [
+      "os.putenv",
+      "os.unsetenv",
+      "os.getenv"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "ndcg@10": 0.5
+    },
+    {
+     "qid": "q012",
+     "question": "check whether a path exists",
+     "top3": [
+      "os.path.exists",
+      "os.path.lexists",
+      "os.path.ismount"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q014",
+     "question": "count how many times each item appears in a list",
+     "top3": [
+      "collections.UserList.count",
+      "collections.Counter.elements",
+      "collections.Counter.most_common"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.25,
+     "ndcg@10": 0.43067655807339306
+    },
+    {
+     "qid": "q016",
+     "question": "double ended queue with fast appends and pops from both sides",
+     "top3": [
+      "asyncio.Queue.qsize",
+      "queue.Queue.qsize",
+      "asyncio.Queue.maxsize"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q018",
+     "question": "cache the results of an expensive function call",
+     "top3": [
+      "functools.cache",
+      "os.getpgid",
+      "functools.lru_cache"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.9197207891481876
+    },
+    {
+     "qid": "q020",
+     "question": "keep the original function name and docstring when writing a decorator",
+     "top3": [
+      "functools.singledispatch",
+      "functools.update_wrapper",
+      "asyncio.StreamWriter.drain"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.25,
+     "ndcg@10": 0.43067655807339306
+    },
+    {
+     "qid": "q022",
+     "question": "iterate over consecutive pairs or group items by a key",
+     "top3": [
+      "itertools.groupby",
+      "heapq.nsmallest",
+      "heapq.nlargest"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.8772153153380493
+    },
+    {
+     "qid": "q024",
+     "question": "format a date as a string like 2024-01-31",
+     "top3": [
+      "datetime.date.strftime",
+      "datetime.date.fromisoformat",
+      "datetime.date"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.8315546295836225
+    },
+    {
+     "qid": "q026",
+     "question": "difference between two dates in days",
+     "top3": [
+      "datetime.date.weekday",
+      "datetime.date",
+      "datetime.date.isoweekday"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q028",
+     "question": "measure elapsed time precisely for benchmarking",
+     "top3": [
+      "time.time_ns",
+      "math.atan",
+      "math.asin"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q030",
+     "question": "find every match of a regex in a string",
+     "top3": [
+      "re.Pattern.match",
+      "re.search",
+      "re.Pattern.search"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.5,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.14285714285714285,
+     "ndcg@10": 0.20438239758848611
+    },
+    {
+     "qid": "q032",
+     "question": "generate a cryptographically secure random token for a password reset link",
+     "top3": [
+      "random.Random.randbytes",
+      "random.randbytes",
+      "secrets.SystemRandom.randbytes"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q034",
+     "question": "shuffle a list in place",
+     "top3": [
+      "random.shuffle",
+      "random.Random.shuffle",
+      "collections.UserList.reverse"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q036",
+     "question": "verify a message signature with a secret key",
+     "top3": [
+      "heapq.nsmallest",
+      "weakref.WeakKeyDictionary.pop",
+      "heapq.nlargest"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q038",
+     "question": "generate a unique identifier",
+     "top3": [
+      "os.sched_setaffinity",
+      "os.sched_getaffinity",
+      "threading.get_ident"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q040",
+     "question": "standard deviation of a sample",
+     "top3": [
+      "statistics.NormalDist.samples",
+      "statistics.NormalDist.zscore",
+      "statistics.NormalDist.variance"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q042",
+     "question": "binary search to insert into a sorted list keeping it sorted",
+     "top3": [
+      "bisect.bisect_left",
+      "bisect.bisect_right",
+      "bisect.bisect"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.8529278650606567
+    },
+    {
+     "qid": "q044",
+     "question": "make a deep copy of a nested object",
+     "top3": [
+      "collections.defaultdict.copy",
+      "copy.copy",
+      "collections.Counter.copy"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.2,
+     "ndcg@10": 0.38685280723454163
+    },
+    {
+     "qid": "q046",
+     "question": "write rows to a CSV file",
+     "top3": [
+      "csv.Sniffer",
+      "csv.unix_dialect",
+      "csv.writer"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "ndcg@10": 0.5
+    },
+    {
+     "qid": "q048",
+     "question": "log messages to a file with timestamps",
+     "top3": [
+      "logging.LogRecord.getMessage",
+      "logging.handlers.NTEventLogHandler.getMessageID",
+      "datetime.datetime.fromtimestamp"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q050",
+     "question": "run a function in a background thread",
+     "top3": [
+      "threading.ThreadError",
+      "asyncio.get_running_loop",
+      "threading.excepthook"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q052",
+     "question": "thread-safe queue between producer and consumer threads",
+     "top3": [
+      "asyncio.Queue",
+      "queue",
+      "threading"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q054",
+     "question": "run several coroutines concurrently and wait for all of them",
+     "top3": [
+      "asyncio.run_coroutine_threadsafe",
+      "asyncio.Runner.run",
+      "asyncio.BaseEventLoop.run_until_complete"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q056",
+     "question": "run an async main function from synchronous code",
+     "top3": [
+      "asyncio.Runner",
+      "asyncio.get_running_loop",
+      "asyncio._get_running_loop"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.25,
+     "ndcg@10": 0.43067655807339306
+    },
+    {
+     "qid": "q058",
+     "question": "temporary directory for tests",
+     "top3": [
+      "tempfile.gettempprefix",
+      "tempfile.gettempprefixb",
+      "tempfile.TemporaryDirectory"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "ndcg@10": 0.5706417189553201
+    },
+    {
+     "qid": "q060",
+     "question": "extract all files from a zip archive",
+     "top3": [
+      "zipfile.ZipFile.namelist",
+      "zipfile.ZipFile.infolist",
+      "zipfile.ZipFile.printdir"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.1,
+     "ndcg@10": 0.2890648263178879
+    },
+    {
+     "qid": "q062",
+     "question": "pack integers into bytes in a binary format",
+     "top3": [
+      "socket.inet_ntoa",
+      "struct.pack",
+      "struct.Struct.pack"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.6309297535714575
+    },
+    {
+     "qid": "q064",
+     "question": "find the closest matching string from a list of words",
+     "top3": [
+      "difflib.get_close_matches",
+      "re.search",
+      "re.Pattern.match"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q066",
+     "question": "remove common leading whitespace from a multiline string",
+     "top3": [
+      "textwrap.dedent",
+      "string.capwords",
+      "collections.deque.remove"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q068",
+     "question": "insert many rows into sqlite efficiently",
+     "top3": [
+      "sqlite3.Cursor.fetchall",
+      "sqlite3.Cursor.fetchone",
+      "sqlite3.Cursor"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q070",
+     "question": "split a URL into scheme, host, path and query",
+     "top3": [
+      "urllib.parse.SplitResult",
+      "urllib.parse.SplitResultBytes",
+      "urllib.parse.ParseResult"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.2,
+     "ndcg@10": 0.45560514958746035
+    },
+    {
+     "qid": "q072",
+     "question": "open a TCP connection to a server",
+     "top3": [
+      "asyncio.Server.close",
+      "asyncio.Server.is_serving",
+      "asyncio.AbstractServer.close"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q074",
+     "question": "suppress a specific exception in a with block",
+     "top3": [
+      "queue.SimpleQueue.get",
+      "queue.Empty",
+      "traceback.TracebackException.from_exception"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q076",
+     "question": "define a class that just holds data with auto generated __init__",
+     "top3": [
+      "logging.setLoggerClass",
+      "random.Random",
+      "csv.excel_tab"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q078",
+     "question": "define a set of named constants",
+     "top3": [
+      "socket.sethostname",
+      "logging.getHandlerNames",
+      "threading.Thread.setName"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q080",
+     "question": "which operating system is the program running on",
+     "top3": [
+      "platform.freedesktop_os_release",
+      "pathlib.UnsupportedOperation",
+      "random.SystemRandom"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    }
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "latency_ms": 1.6332472500010908,
+   "recall@5": 0.5958333333333333,
+   "recall@10": 0.675,
+   "hit@1": 0.3,
+   "hit@5": 0.675,
+   "mrr@10": 0.44208333333333333,
+   "ndcg@10": 0.48216847511115263,
+   "per_question": [
+    {
+     "qid": "q002",
+     "question": "parse a JSON string into a Python dict",
+     "top3": [
+      "json.JSONDecoder",
+      "json.loads",
+      "json.load"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.6309297535714575
+    },
+    {
+     "qid": "q004",
+     "question": "find all files matching a wildcard pattern recursively in a folder",
+     "top3": [
+      "glob.translate",
+      "pathlib.Path.rglob",
+      "pathlib.Path.glob"
+     ],
+     "recall@5": 0.6666666666666666,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.6978817289434457
+    },
+    {
+     "qid": "q006",
+     "question": "delete a directory tree including everything inside it",
+     "top3": [
+      "tempfile.TemporaryDirectory",
+      "tempfile.mkdtemp",
+      "os.walk"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q008",
+     "question": "run a shell command and capture its output",
+     "top3": [
+      "subprocess",
+      "subprocess.CompletedProcess",
+      "subprocess.run"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "ndcg@10": 0.5249810332008933
+    },
+    {
+     "qid": "q010",
+     "question": "get an environment variable with a default value",
+     "top3": [
+      "os.putenv",
+      "os.getenvb",
+      "os.getenv"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "ndcg@10": 0.5
+    },
+    {
+     "qid": "q012",
+     "question": "check whether a path exists",
+     "top3": [
+      "os.path.exists",
+      "os.path.lexists",
+      "os.path.ismount"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q014",
+     "question": "count how many times each item appears in a list",
+     "top3": [
+      "collections.UserList.count",
+      "collections.Counter.elements",
+      "collections.Counter"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "ndcg@10": 0.5
+    },
+    {
+     "qid": "q016",
+     "question": "double ended queue with fast appends and pops from both sides",
+     "top3": [
+      "collections.deque.append",
+      "queue.Queue.qsize",
+      "collections.UserList.append"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q018",
+     "question": "cache the results of an expensive function call",
+     "top3": [
+      "functools.cache",
+      "functools.lru_cache",
+      "platform.uname_result"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q020",
+     "question": "keep the original function name and docstring when writing a decorator",
+     "top3": [
+      "functools.singledispatch",
+      "functools.wraps",
+      "functools.update_wrapper"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.6309297535714575
+    },
+    {
+     "qid": "q022",
+     "question": "iterate over consecutive pairs or group items by a key",
+     "top3": [
+      "itertools.groupby",
+      "weakref.WeakKeyDictionary.update",
+      "heapq.nsmallest"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.7977228895450266
+    },
+    {
+     "qid": "q024",
+     "question": "format a date as a string like 2024-01-31",
+     "top3": [
+      "datetime.date.strftime",
+      "datetime.date.fromisoformat",
+      "datetime.date.isoformat"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.9197207891481876
+    },
+    {
+     "qid": "q026",
+     "question": "difference between two dates in days",
+     "top3": [
+      "datetime.date",
+      "datetime.date.isoweekday",
+      "datetime.date.weekday"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.16666666666666666,
+     "ndcg@10": 0.3562071871080222
+    },
+    {
+     "qid": "q028",
+     "question": "measure elapsed time precisely for benchmarking",
+     "top3": [
+      "os.times",
+      "math.atan",
+      "math.acos"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.2,
+     "ndcg@10": 0.38685280723454163
+    },
+    {
+     "qid": "q030",
+     "question": "find every match of a regex in a string",
+     "top3": [
+      "re.Pattern.match",
+      "re.match",
+      "re.search"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.2,
+     "ndcg@10": 0.23719771276929622
+    },
+    {
+     "qid": "q032",
+     "question": "generate a cryptographically secure random token for a password reset link",
+     "top3": [
+      "random.randbytes",
+      "random.Random.randbytes",
+      "secrets"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.2,
+     "ndcg@10": 0.45560514958746035
+    },
+    {
+     "qid": "q034",
+     "question": "shuffle a list in place",
+     "top3": [
+      "random.shuffle",
+      "random.Random.shuffle",
+      "collections.UserList.reverse"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q036",
+     "question": "verify a message signature with a secret key",
+     "top3": [
+      "hmac.digest",
+      "weakref.WeakKeyDictionary.keys",
+      "hmac"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.6131471927654584
+    },
+    {
+     "qid": "q038",
+     "question": "generate a unique identifier",
+     "top3": [
+      "threading.get_ident",
+      "threading.get_native_id",
+      "os.sched_getaffinity"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q040",
+     "question": "standard deviation of a sample",
+     "top3": [
+      "statistics.NormalDist.samples",
+      "random.normalvariate",
+      "statistics.NormalDist.zscore"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q042",
+     "question": "binary search to insert into a sorted list keeping it sorted",
+     "top3": [
+      "bisect.insort",
+      "bisect.bisect",
+      "bisect.insort_left"
+     ],
+     "recall@5": 0.6666666666666666,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.8179809735263114
+    },
+    {
+     "qid": "q044",
+     "question": "make a deep copy of a nested object",
+     "top3": [
+      "copy",
+      "copy.copy",
+      "copy.deepcopy"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "ndcg@10": 0.5
+    },
+    {
+     "qid": "q046",
+     "question": "write rows to a CSV file",
+     "top3": [
+      "csv.writer",
+      "csv.Sniffer",
+      "csv.reader"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q048",
+     "question": "log messages to a file with timestamps",
+     "top3": [
+      "logging.LogRecord.getMessage",
+      "logging.handlers.NTEventLogHandler.getMessageID",
+      "datetime.datetime.timestamp"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q050",
+     "question": "run a function in a background thread",
+     "top3": [
+      "asyncio._get_running_loop",
+      "asyncio.get_running_loop",
+      "threading.Thread.is_alive"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q052",
+     "question": "thread-safe queue between producer and consumer threads",
+     "top3": [
+      "asyncio.Queue",
+      "queue",
+      "queue.Queue.join"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q054",
+     "question": "run several coroutines concurrently and wait for all of them",
+     "top3": [
+      "asyncio.run_coroutine_threadsafe",
+      "concurrent.futures.Executor.shutdown",
+      "concurrent.futures.ThreadPoolExecutor.shutdown"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q056",
+     "question": "run an async main function from synchronous code",
+     "top3": [
+      "asyncio.Runner",
+      "asyncio.run",
+      "uuid.main"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.6309297535714575
+    },
+    {
+     "qid": "q058",
+     "question": "temporary directory for tests",
+     "top3": [
+      "tempfile.TemporaryDirectory",
+      "tempfile.gettempprefixb",
+      "tempfile.gettempprefix"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.8503449055347546
+    },
+    {
+     "qid": "q060",
+     "question": "extract all files from a zip archive",
+     "top3": [
+      "zipfile.ZipFile.extract",
+      "zipfile.ZipFile.namelist",
+      "zipfile.ZipFile.infolist"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.25,
+     "ndcg@10": 0.43067655807339306
+    },
+    {
+     "qid": "q062",
+     "question": "pack integers into bytes in a binary format",
+     "top3": [
+      "struct.pack",
+      "socket.inet_ntoa",
+      "struct.Struct.pack"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q064",
+     "question": "find the closest matching string from a list of words",
+     "top3": [
+      "difflib.get_close_matches",
+      "re.findall",
+      "re.match"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q066",
+     "question": "remove common leading whitespace from a multiline string",
+     "top3": [
+      "textwrap.dedent",
+      "string.capwords",
+      "collections.deque.remove"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q068",
+     "question": "insert many rows into sqlite efficiently",
+     "top3": [
+      "sqlite3.Cursor.fetchall",
+      "sqlite3.Cursor.fetchone",
+      "sqlite3.Row.keys"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q070",
+     "question": "split a URL into scheme, host, path and query",
+     "top3": [
+      "urllib.parse.SplitResult",
+      "urllib.parse.SplitResultBytes",
+      "urllib.parse.urlsplit"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "ndcg@10": 0.5437713091520254
+    },
+    {
+     "qid": "q072",
+     "question": "open a TCP connection to a server",
+     "top3": [
+      "asyncio.Server.close",
+      "asyncio.AbstractServer.close",
+      "asyncio.Server.wait_closed"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q074",
+     "question": "suppress a specific exception in a with block",
+     "top3": [
+      "queue.SimpleQueue.get",
+      "contextlib.suppress",
+      "queue.Empty"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.6309297535714575
+    },
+    {
+     "qid": "q076",
+     "question": "define a class that just holds data with auto generated __init__",
+     "top3": [
+      "logging.setLoggerClass",
+      "dataclasses.dataclass",
+      "enum.auto"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.6309297535714575
+    },
+    {
+     "qid": "q078",
+     "question": "define a set of named constants",
+     "top3": [
+      "threading.Thread.setName",
+      "logging.setLoggerClass",
+      "logging.getHandlerNames"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q080",
+     "question": "which operating system is the program running on",
+     "top3": [
+      "random.SystemRandom",
+      "pathlib",
+      "secrets.SystemRandom"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    }
+   ]
+  },
+  {
+   "mode": "hybrid+rerank",
+   "latency_ms": 2.6161639999997988,
+   "recall@5": 0.6541666666666667,
+   "recall@10": 0.6875,
+   "hit@1": 0.325,
+   "hit@5": 0.7,
+   "mrr@10": 0.4806944444444444,
+   "ndcg@10": 0.5172137626799351,
+   "per_question": [
+    {
+     "qid": "q002",
+     "question": "parse a JSON string into a Python dict",
+     "top3": [
+      "json.JSONDecoder",
+      "json.loads",
+      "json.load"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.6309297535714575
+    },
+    {
+     "qid": "q004",
+     "question": "find all files matching a wildcard pattern recursively in a folder",
+     "top3": [
+      "glob.glob",
+      "glob.iglob",
+      "glob.translate"
+     ],
+     "recall@5": 0.6666666666666666,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.8385465274895063
+    },
+    {
+     "qid": "q006",
+     "question": "delete a directory tree including everything inside it",
+     "top3": [
+      "tempfile.TemporaryDirectory",
+      "os.walk",
+      "shutil.rmtree"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "ndcg@10": 0.5
+    },
+    {
+     "qid": "q008",
+     "question": "run a shell command and capture its output",
+     "top3": [
+      "subprocess",
+      "subprocess.run",
+      "subprocess.check_output"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.6934264036172708
+    },
+    {
+     "qid": "q010",
+     "question": "get an environment variable with a default value",
+     "top3": [
+      "shutil.get_terminal_size",
+      "os.putenv",
+      "time.tzset"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.2,
+     "ndcg@10": 0.38685280723454163
+    },
+    {
+     "qid": "q012",
+     "question": "check whether a path exists",
+     "top3": [
+      "os.path.exists",
+      "os.path.lexists",
+      "pathlib.Path.touch"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q014",
+     "question": "count how many times each item appears in a list",
+     "top3": [
+      "collections.Counter.elements",
+      "collections.UserList.count",
+      "csv.Sniffer.sniff"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.25,
+     "ndcg@10": 0.43067655807339306
+    },
+    {
+     "qid": "q016",
+     "question": "double ended queue with fast appends and pops from both sides",
+     "top3": [
+      "collections",
+      "socket.SocketType.shutdown",
+      "collections.deque.append"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q018",
+     "question": "cache the results of an expensive function call",
+     "top3": [
+      "functools.lru_cache",
+      "functools.cache",
+      "platform.uname_result"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q020",
+     "question": "keep the original function name and docstring when writing a decorator",
+     "top3": [
+      "functools.wraps",
+      "functools.update_wrapper",
+      "functools.singledispatch"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q022",
+     "question": "iterate over consecutive pairs or group items by a key",
+     "top3": [
+      "itertools.groupby",
+      "weakref.WeakKeyDictionary.update",
+      "collections.ChainMap.popitem"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.6131471927654584
+    },
+    {
+     "qid": "q024",
+     "question": "format a date as a string like 2024-01-31",
+     "top3": [
+      "time.strptime",
+      "time.strftime",
+      "datetime.date.strftime"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "ndcg@10": 0.5437713091520254
+    },
+    {
+     "qid": "q026",
+     "question": "difference between two dates in days",
+     "top3": [
+      "datetime.timedelta",
+      "math.remainder",
+      "difflib"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q028",
+     "question": "measure elapsed time precisely for benchmarking",
+     "top3": [
+      "os.times_result",
+      "time.perf_counter",
+      "os.times"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.6309297535714575
+    },
+    {
+     "qid": "q030",
+     "question": "find every match of a regex in a string",
+     "top3": [
+      "re",
+      "difflib.SequenceMatcher.find_longest_match",
+      "difflib.SequenceMatcher"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.5,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.1111111111111111,
+     "ndcg@10": 0.18457569677956817
+    },
+    {
+     "qid": "q032",
+     "question": "generate a cryptographically secure random token for a password reset link",
+     "top3": [
+      "secrets",
+      "random.Random.randbytes",
+      "secrets.token_urlsafe"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "ndcg@10": 0.5437713091520254
+    },
+    {
+     "qid": "q034",
+     "question": "shuffle a list in place",
+     "top3": [
+      "random.shuffle",
+      "random.Random.shuffle",
+      "collections.UserList.reverse"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q036",
+     "question": "verify a message signature with a secret key",
+     "top3": [
+      "hmac",
+      "hmac.digest",
+      "enum.verify"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.38685280723454163
+    },
+    {
+     "qid": "q038",
+     "question": "generate a unique identifier",
+     "top3": [
+      "uuid",
+      "threading.get_native_id",
+      "threading.get_ident"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q040",
+     "question": "standard deviation of a sample",
+     "top3": [
+      "statistics.NormalDist.samples",
+      "statistics",
+      "random.normalvariate"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q042",
+     "question": "binary search to insert into a sorted list keeping it sorted",
+     "top3": [
+      "bisect.insort",
+      "bisect.insort_left",
+      "bisect.insort_right"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.9060254355346823
+    },
+    {
+     "qid": "q044",
+     "question": "make a deep copy of a nested object",
+     "top3": [
+      "copy",
+      "copy.deepcopy",
+      "difflib.Differ"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.6309297535714575
+    },
+    {
+     "qid": "q046",
+     "question": "write rows to a CSV file",
+     "top3": [
+      "csv",
+      "csv.reader",
+      "csv.writer"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "ndcg@10": 0.5
+    },
+    {
+     "qid": "q048",
+     "question": "log messages to a file with timestamps",
+     "top3": [
+      "logging.LogRecord.getMessage",
+      "logging.Formatter",
+      "logging.handlers.NTEventLogHandler.getMessageID"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q050",
+     "question": "run a function in a background thread",
+     "top3": [
+      "asyncio._get_running_loop",
+      "asyncio.get_running_loop",
+      "threading.Thread.is_alive"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q052",
+     "question": "thread-safe queue between producer and consumer threads",
+     "top3": [
+      "asyncio.Queue",
+      "queue",
+      "queue.Queue.join"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q054",
+     "question": "run several coroutines concurrently and wait for all of them",
+     "top3": [
+      "concurrent.futures.Executor.shutdown",
+      "concurrent.futures.ProcessPoolExecutor.shutdown",
+      "concurrent.futures.ThreadPoolExecutor.shutdown"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q056",
+     "question": "run an async main function from synchronous code",
+     "top3": [
+      "asyncio.Runner",
+      "asyncio.run",
+      "subprocess"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.6309297535714575
+    },
+    {
+     "qid": "q058",
+     "question": "temporary directory for tests",
+     "top3": [
+      "tempfile.TemporaryDirectory",
+      "tempfile.gettempprefix",
+      "tempfile.gettempprefixb"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.8503449055347546
+    },
+    {
+     "qid": "q060",
+     "question": "extract all files from a zip archive",
+     "top3": [
+      "zipfile.ZipFile.extract",
+      "zipfile.ZipFile.extractall",
+      "zipfile.ZipFile.namelist"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.6309297535714575
+    },
+    {
+     "qid": "q062",
+     "question": "pack integers into bytes in a binary format",
+     "top3": [
+      "struct.pack",
+      "socket.inet_ntoa",
+      "socket"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q064",
+     "question": "find the closest matching string from a list of words",
+     "top3": [
+      "difflib.get_close_matches",
+      "re",
+      "difflib"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q066",
+     "question": "remove common leading whitespace from a multiline string",
+     "top3": [
+      "textwrap.dedent",
+      "string.capwords",
+      "base64.a85decode"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q068",
+     "question": "insert many rows into sqlite efficiently",
+     "top3": [
+      "sqlite3",
+      "sqlite3.Row.keys",
+      "sqlite3.Cursor.fetchall"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q070",
+     "question": "split a URL into scheme, host, path and query",
+     "top3": [
+      "urllib.parse.SplitResult",
+      "urllib.parse.SplitResultBytes",
+      "urllib.parse.urlsplit"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "ndcg@10": 0.5249810332008933
+    },
+    {
+     "qid": "q072",
+     "question": "open a TCP connection to a server",
+     "top3": [
+      "asyncio.Server.close",
+      "socket",
+      "asyncio.AbstractServer.close"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q074",
+     "question": "suppress a specific exception in a with block",
+     "top3": [
+      "contextlib.suppress",
+      "queue.SimpleQueue.get",
+      "queue.Empty"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q076",
+     "question": "define a class that just holds data with auto generated __init__",
+     "top3": [
+      "logging.setLoggerClass",
+      "dataclasses.dataclass",
+      "copy"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.6309297535714575
+    },
+    {
+     "qid": "q078",
+     "question": "define a set of named constants",
+     "top3": [
+      "socket",
+      "logging.setLoggerClass",
+      "re"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q080",
+     "question": "which operating system is the program running on",
+     "top3": [
+      "pathlib",
+      "platform.freedesktop_os_release",
+      "random.SystemRandom"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    }
+   ]
+  }
+ ]
+}

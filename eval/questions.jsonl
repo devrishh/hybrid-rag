@@ -1,0 +1,80 @@
+{"qid": "q001", "question": "How do I pretty-print JSON with indentation?", "relevant": ["json.dumps", "json.dump"], "split": "dev"}
+{"qid": "q002", "question": "parse a JSON string into a Python dict", "relevant": ["json.loads"], "split": "test"}
+{"qid": "q003", "question": "create a directory and all missing parent directories", "relevant": ["os.makedirs", "pathlib.Path.mkdir"], "split": "dev"}
+{"qid": "q004", "question": "find all files matching a wildcard pattern recursively in a folder", "relevant": ["pathlib.Path.rglob", "glob.glob", "pathlib.Path.glob"], "split": "test"}
+{"qid": "q005", "question": "read an entire text file into a string with pathlib", "relevant": ["pathlib.Path.read_text"], "split": "dev"}
+{"qid": "q006", "question": "delete a directory tree including everything inside it", "relevant": ["shutil.rmtree"], "split": "test"}
+{"qid": "q007", "question": "copy a file while preserving its metadata like modification time", "relevant": ["shutil.copy2"], "split": "dev"}
+{"qid": "q008", "question": "run a shell command and capture its output", "relevant": ["subprocess.run", "subprocess.check_output"], "split": "test"}
+{"qid": "q009", "question": "kill a subprocess if it takes too long", "relevant": ["subprocess.run", "subprocess.Popen.wait", "subprocess.Popen.communicate"], "split": "dev"}
+{"qid": "q010", "question": "get an environment variable with a default value", "relevant": ["os.getenv"], "split": "test"}
+{"qid": "q011", "question": "join path components in an OS independent way", "relevant": ["os.path.join"], "split": "dev"}
+{"qid": "q012", "question": "check whether a path exists", "relevant": ["os.path.exists"], "split": "test"}
+{"qid": "q013", "question": "split a filename into name and extension", "relevant": ["os.path.splitext"], "split": "dev"}
+{"qid": "q014", "question": "count how many times each item appears in a list", "relevant": ["collections.Counter"], "split": "test"}
+{"qid": "q015", "question": "dictionary that gives a default value for missing keys", "relevant": ["collections.defaultdict"], "split": "dev"}
+{"qid": "q016", "question": "double ended queue with fast appends and pops from both sides", "relevant": ["collections.deque"], "split": "test"}
+{"qid": "q017", "question": "get the n most frequent elements", "relevant": ["collections.Counter.most_common", "heapq.nlargest"], "split": "dev"}
+{"qid": "q018", "question": "cache the results of an expensive function call", "relevant": ["functools.lru_cache", "functools.cache"], "split": "test"}
+{"qid": "q019", "question": "fix some arguments of a function to create a new callable", "relevant": ["functools.partial"], "split": "dev"}
+{"qid": "q020", "question": "keep the original function name and docstring when writing a decorator", "relevant": ["functools.wraps"], "split": "test"}
+{"qid": "q021", "question": "all possible orderings of a list", "relevant": ["itertools.permutations"], "split": "dev"}
+{"qid": "q022", "question": "iterate over consecutive pairs or group items by a key", "relevant": ["itertools.groupby", "itertools.pairwise"], "split": "test"}
+{"qid": "q023", "question": "convert a string into a datetime using a format", "relevant": ["datetime.datetime.strptime"], "split": "dev"}
+{"qid": "q024", "question": "format a date as a string like 2024-01-31", "relevant": ["datetime.date.strftime", "datetime.date.isoformat"], "split": "test"}
+{"qid": "q025", "question": "get the current time in UTC with timezone", "relevant": ["datetime.datetime.now", "datetime.datetime.utcnow"], "split": "dev"}
+{"qid": "q026", "question": "difference between two dates in days", "relevant": ["datetime.timedelta"], "split": "test"}
+{"qid": "q027", "question": "sleep for a few seconds", "relevant": ["time.sleep"], "split": "dev"}
+{"qid": "q028", "question": "measure elapsed time precisely for benchmarking", "relevant": ["time.perf_counter"], "split": "test"}
+{"qid": "q029", "question": "replace all matches of a regular expression", "relevant": ["re.sub"], "split": "dev"}
+{"qid": "q030", "question": "find every match of a regex in a string", "relevant": ["re.findall", "re.finditer"], "split": "test"}
+{"qid": "q031", "question": "compile a regular expression for reuse", "relevant": ["re.compile"], "split": "dev"}
+{"qid": "q032", "question": "generate a cryptographically secure random token for a password reset link", "relevant": ["secrets.token_urlsafe", "secrets.token_hex"], "split": "test"}
+{"qid": "q033", "question": "pick a random element from a list", "relevant": ["random.choice"], "split": "dev"}
+{"qid": "q034", "question": "shuffle a list in place", "relevant": ["random.shuffle"], "split": "test"}
+{"qid": "q035", "question": "compute the SHA-256 hash of some bytes", "relevant": ["hashlib.sha256", "hashlib.new"], "split": "dev"}
+{"qid": "q036", "question": "verify a message signature with a secret key", "relevant": ["hmac.new", "hmac.digest"], "split": "test"}
+{"qid": "q037", "question": "encode binary data as base64 text", "relevant": ["base64.b64encode", "base64.encodebytes"], "split": "dev"}
+{"qid": "q038", "question": "generate a unique identifier", "relevant": ["uuid.uuid4"], "split": "test"}
+{"qid": "q039", "question": "mean and median of a list of numbers", "relevant": ["statistics.mean", "statistics.median"], "split": "dev"}
+{"qid": "q040", "question": "standard deviation of a sample", "relevant": ["statistics.stdev"], "split": "test"}
+{"qid": "q041", "question": "check if two floats are approximately equal", "relevant": ["math.isclose"], "split": "dev"}
+{"qid": "q042", "question": "binary search to insert into a sorted list keeping it sorted", "relevant": ["bisect.insort", "bisect.insort_right", "bisect.bisect_left"], "split": "test"}
+{"qid": "q043", "question": "priority queue: push and pop the smallest item", "relevant": ["heapq.heappush", "heapq.heappop"], "split": "dev"}
+{"qid": "q044", "question": "make a deep copy of a nested object", "relevant": ["copy.deepcopy"], "split": "test"}
+{"qid": "q045", "question": "read rows from a CSV file", "relevant": ["csv.reader"], "split": "dev"}
+{"qid": "q046", "question": "write rows to a CSV file", "relevant": ["csv.writer"], "split": "test"}
+{"qid": "q047", "question": "parse command line arguments and flags", "relevant": ["argparse.ArgumentParser"], "split": "dev"}
+{"qid": "q048", "question": "log messages to a file with timestamps", "relevant": ["logging.basicConfig", "logging.FileHandler"], "split": "test"}
+{"qid": "q049", "question": "rotate log files when they get too big", "relevant": ["logging.handlers.RotatingFileHandler"], "split": "dev"}
+{"qid": "q050", "question": "run a function in a background thread", "relevant": ["threading.Thread"], "split": "test"}
+{"qid": "q051", "question": "prevent two threads from modifying shared data at the same time", "relevant": ["threading.Lock", "threading.RLock"], "split": "dev"}
+{"qid": "q052", "question": "thread-safe queue between producer and consumer threads", "relevant": ["queue.Queue"], "split": "test"}
+{"qid": "q053", "question": "run many tasks in parallel with a pool of worker threads", "relevant": ["concurrent.futures.ThreadPoolExecutor"], "split": "dev"}
+{"qid": "q054", "question": "run several coroutines concurrently and wait for all of them", "relevant": ["asyncio.gather", "asyncio.wait"], "split": "test"}
+{"qid": "q055", "question": "cancel an async operation if it takes longer than a timeout", "relevant": ["asyncio.wait_for", "asyncio.timeout"], "split": "dev"}
+{"qid": "q056", "question": "run an async main function from synchronous code", "relevant": ["asyncio.run"], "split": "test"}
+{"qid": "q057", "question": "create a temporary file that is deleted automatically", "relevant": ["tempfile.NamedTemporaryFile", "tempfile.TemporaryFile"], "split": "dev"}
+{"qid": "q058", "question": "temporary directory for tests", "relevant": ["tempfile.TemporaryDirectory", "tempfile.mkdtemp"], "split": "test"}
+{"qid": "q059", "question": "compress data with gzip", "relevant": ["gzip.compress", "gzip.open", "gzip.GzipFile"], "split": "dev"}
+{"qid": "q060", "question": "extract all files from a zip archive", "relevant": ["zipfile.ZipFile.extractall"], "split": "test"}
+{"qid": "q061", "question": "serialize a Python object to bytes and load it back", "relevant": ["pickle.dumps", "pickle.loads", "pickle.dump", "pickle.load"], "split": "dev"}
+{"qid": "q062", "question": "pack integers into bytes in a binary format", "relevant": ["struct.pack"], "split": "test"}
+{"qid": "q063", "question": "show the differences between two lists of lines like a patch", "relevant": ["difflib.unified_diff", "difflib.ndiff"], "split": "dev"}
+{"qid": "q064", "question": "find the closest matching string from a list of words", "relevant": ["difflib.get_close_matches"], "split": "test"}
+{"qid": "q065", "question": "wrap long text to a fixed width", "relevant": ["textwrap.wrap", "textwrap.fill"], "split": "dev"}
+{"qid": "q066", "question": "remove common leading whitespace from a multiline string", "relevant": ["textwrap.dedent"], "split": "test"}
+{"qid": "q067", "question": "execute SQL queries on a local database file", "relevant": ["sqlite3.connect", "sqlite3.Cursor.execute", "sqlite3.Connection.execute"], "split": "dev"}
+{"qid": "q068", "question": "insert many rows into sqlite efficiently", "relevant": ["sqlite3.Cursor.executemany", "sqlite3.Connection.executemany"], "split": "test"}
+{"qid": "q069", "question": "percent-encode a string for use in a URL query", "relevant": ["urllib.parse.quote", "urllib.parse.urlencode", "urllib.parse.quote_plus"], "split": "dev"}
+{"qid": "q070", "question": "split a URL into scheme, host, path and query", "relevant": ["urllib.parse.urlparse", "urllib.parse.urlsplit"], "split": "test"}
+{"qid": "q071", "question": "download a web page with the standard library", "relevant": ["urllib.request.urlopen"], "split": "dev"}
+{"qid": "q072", "question": "open a TCP connection to a server", "relevant": ["socket.create_connection"], "split": "test"}
+{"qid": "q073", "question": "print the stack trace of the current exception", "relevant": ["traceback.print_exc", "traceback.format_exc", "traceback.print_exception"], "split": "dev"}
+{"qid": "q074", "question": "suppress a specific exception in a with block", "relevant": ["contextlib.suppress"], "split": "test"}
+{"qid": "q075", "question": "write a context manager using a generator function", "relevant": ["contextlib.contextmanager"], "split": "dev"}
+{"qid": "q076", "question": "define a class that just holds data with auto generated __init__", "relevant": ["dataclasses.dataclass"], "split": "test"}
+{"qid": "q077", "question": "convert a dataclass instance into a dictionary", "relevant": ["dataclasses.asdict"], "split": "dev"}
+{"qid": "q078", "question": "define a set of named constants", "relevant": ["enum.Enum"], "split": "test"}
+{"qid": "q079", "question": "handle Ctrl+C or a termination signal", "relevant": ["signal.signal"], "split": "dev"}
+{"qid": "q080", "question": "which operating system is the program running on", "relevant": ["platform.system"], "split": "test"}

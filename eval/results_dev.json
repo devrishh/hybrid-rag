@@ -1,0 +1,2460 @@
+{
+ "meta": {
+  "n_questions": 40,
+  "n_chunks": 2097,
+  "pool": 50,
+  "embedder": "lsa-256",
+  "reranker": "ltr",
+  "split": "dev"
+ },
+ "results": [
+  {
+   "mode": "bm25",
+   "latency_ms": 0.1865057749995458,
+   "recall@5": 0.5916666666666667,
+   "recall@10": 0.70625,
+   "hit@1": 0.3,
+   "hit@5": 0.75,
+   "mrr@10": 0.49874999999999997,
+   "ndcg@10": 0.5168402722175972,
+   "per_question": [
+    {
+     "qid": "q001",
+     "question": "How do I pretty-print JSON with indentation?",
+     "top3": [
+      "json",
+      "json.dumps",
+      "json.dump"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.6934264036172708
+    },
+    {
+     "qid": "q003",
+     "question": "create a directory and all missing parent directories",
+     "top3": [
+      "pathlib.Path.mkdir",
+      "pathlib.Path.unlink",
+      "tempfile.mkdtemp"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.6131471927654584
+    },
+    {
+     "qid": "q005",
+     "question": "read an entire text file into a string with pathlib",
+     "top3": [
+      "pathlib.Path.read_text",
+      "pathlib.Path.write_text",
+      "textwrap.TextWrapper.fill"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q007",
+     "question": "copy a file while preserving its metadata like modification time",
+     "top3": [
+      "shutil.copystat",
+      "shutil.copy2",
+      "shutil"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.6309297535714575
+    },
+    {
+     "qid": "q009",
+     "question": "kill a subprocess if it takes too long",
+     "top3": [
+      "http.client.LineTooLong",
+      "subprocess.Popen.kill",
+      "asyncio.SubprocessTransport.kill"
+     ],
+     "recall@5": 0.3333333333333333,
+     "recall@10": 0.3333333333333333,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.25,
+     "ndcg@10": 0.20210734650054757
+    },
+    {
+     "qid": "q011",
+     "question": "join path components in an OS independent way",
+     "top3": [
+      "os.path.join",
+      "os.path.basename",
+      "os.path.dirname"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q013",
+     "question": "split a filename into name and extension",
+     "top3": [
+      "shutil.unpack_archive",
+      "os.path.splitext",
+      "sqlite3.Connection.load_extension"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.6309297535714575
+    },
+    {
+     "qid": "q015",
+     "question": "dictionary that gives a default value for missing keys",
+     "top3": [
+      "collections.OrderedDict.setdefault",
+      "weakref.WeakValueDictionary.get",
+      "weakref.WeakKeyDictionary.get"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q017",
+     "question": "get the n most frequent elements",
+     "top3": [
+      "statistics.multimode",
+      "collections.Counter.most_common",
+      "collections.Counter"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.38685280723454163
+    },
+    {
+     "qid": "q019",
+     "question": "fix some arguments of a function to create a new callable",
+     "top3": [
+      "sqlite3.Connection.create_function",
+      "tempfile.mkdtemp",
+      "tempfile.mktemp"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.2,
+     "ndcg@10": 0.38685280723454163
+    },
+    {
+     "qid": "q021",
+     "question": "all possible orderings of a list",
+     "top3": [
+      "difflib.get_close_matches",
+      "random.sample",
+      "random.Random.sample"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q023",
+     "question": "convert a string into a datetime using a format",
+     "top3": [
+      "datetime.datetime.strptime",
+      "datetime.datetime.fromisoformat",
+      "datetime.time.fromisoformat"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q025",
+     "question": "get the current time in UTC with timezone",
+     "top3": [
+      "datetime.timezone.fromutc",
+      "time.tzset",
+      "datetime.timezone"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.2,
+     "ndcg@10": 0.23719771276929622
+    },
+    {
+     "qid": "q027",
+     "question": "sleep for a few seconds",
+     "top3": [
+      "time.sleep",
+      "asyncio.sleep",
+      "sqlite3.Connection.backup"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q029",
+     "question": "replace all matches of a regular expression",
+     "top3": [
+      "fnmatch",
+      "re",
+      "glob.translate"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.1,
+     "ndcg@10": 0.2890648263178879
+    },
+    {
+     "qid": "q031",
+     "question": "compile a regular expression for reuse",
+     "top3": [
+      "re.compile",
+      "fnmatch",
+      "re.Pattern"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q033",
+     "question": "pick a random element from a list",
+     "top3": [
+      "random",
+      "random.Random.choices",
+      "random.Random.sample"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.16666666666666666,
+     "ndcg@10": 0.3562071871080222
+    },
+    {
+     "qid": "q035",
+     "question": "compute the SHA-256 hash of some bytes",
+     "top3": [
+      "hashlib.sha3_256",
+      "hashlib.sha256",
+      "hashlib"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.38685280723454163
+    },
+    {
+     "qid": "q037",
+     "question": "encode binary data as base64 text",
+     "top3": [
+      "base64.encode",
+      "base64.encodebytes",
+      "base64"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.6240505200038379
+    },
+    {
+     "qid": "q039",
+     "question": "mean and median of a list of numbers",
+     "top3": [
+      "statistics",
+      "statistics.median",
+      "statistics.median_high"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.38685280723454163
+    },
+    {
+     "qid": "q041",
+     "question": "check if two floats are approximately equal",
+     "top3": [
+      "math.sumprod",
+      "datetime.timedelta",
+      "time.mktime"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q043",
+     "question": "priority queue: push and pop the smallest item",
+     "top3": [
+      "heapq",
+      "heapq.heappushpop",
+      "heapq.heappop"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "ndcg@10": 0.5
+    },
+    {
+     "qid": "q045",
+     "question": "read rows from a CSV file",
+     "top3": [
+      "csv.reader",
+      "csv",
+      "csv.excel"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q047",
+     "question": "parse command line arguments and flags",
+     "top3": [
+      "argparse",
+      "argparse.Action",
+      "argparse.BooleanOptionalAction"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.1,
+     "ndcg@10": 0.2890648263178879
+    },
+    {
+     "qid": "q049",
+     "question": "rotate log files when they get too big",
+     "top3": [
+      "logging.handlers.RotatingFileHandler.doRollover",
+      "logging.handlers.BaseRotatingHandler",
+      "logging.handlers.RotatingFileHandler"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "ndcg@10": 0.5
+    },
+    {
+     "qid": "q051",
+     "question": "prevent two threads from modifying shared data at the same time",
+     "top3": [
+      "secrets.compare_digest",
+      "threading.RLock",
+      "time.thread_time"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.38685280723454163
+    },
+    {
+     "qid": "q053",
+     "question": "run many tasks in parallel with a pool of worker threads",
+     "top3": [
+      "concurrent.futures.ThreadPoolExecutor",
+      "concurrent.futures.ProcessPoolExecutor",
+      "concurrent.futures.ThreadPoolExecutor.shutdown"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q055",
+     "question": "cancel an async operation if it takes longer than a timeout",
+     "top3": [
+      "asyncio.timeout",
+      "asyncio.timeout_at",
+      "asyncio.wait_for"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.9197207891481876
+    },
+    {
+     "qid": "q057",
+     "question": "create a temporary file that is deleted automatically",
+     "top3": [
+      "tempfile.NamedTemporaryFile",
+      "tempfile.TemporaryDirectory",
+      "tempfile.TemporaryFile"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.9197207891481876
+    },
+    {
+     "qid": "q059",
+     "question": "compress data with gzip",
+     "top3": [
+      "gzip.compress",
+      "gzip.decompress",
+      "gzip"
+     ],
+     "recall@5": 0.6666666666666666,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.7864724919925569
+    },
+    {
+     "qid": "q061",
+     "question": "serialize a Python object to bytes and load it back",
+     "top3": [
+      "pickle",
+      "sqlite3.Connection.serialize",
+      "pickle.loads"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 0.75,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "ndcg@10": 0.4761627026161036
+    },
+    {
+     "qid": "q063",
+     "question": "show the differences between two lists of lines like a patch",
+     "top3": [
+      "difflib",
+      "difflib.Differ.compare",
+      "difflib.Differ"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.5,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.1,
+     "ndcg@10": 0.17723928678404774
+    },
+    {
+     "qid": "q065",
+     "question": "wrap long text to a fixed width",
+     "top3": [
+      "textwrap.TextWrapper",
+      "textwrap.wrap",
+      "textwrap.TextWrapper.wrap"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.6509209298071326
+    },
+    {
+     "qid": "q067",
+     "question": "execute SQL queries on a local database file",
+     "top3": [
+      "sqlite3",
+      "sqlite3.Connection.execute",
+      "sqlite3.Cursor.execute"
+     ],
+     "recall@5": 0.6666666666666666,
+     "recall@10": 0.6666666666666666,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.5307212739772434
+    },
+    {
+     "qid": "q069",
+     "question": "percent-encode a string for use in a URL query",
+     "top3": [
+      "urllib.parse.parse_qs",
+      "urllib.parse.parse_qsl",
+      "urllib.parse.urlencode"
+     ],
+     "recall@5": 0.6666666666666666,
+     "recall@10": 0.6666666666666666,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "ndcg@10": 0.41618115554873086
+    },
+    {
+     "qid": "q071",
+     "question": "download a web page with the standard library",
+     "top3": [
+      "time.tzset",
+      "logging.NullHandler",
+      "base64.standard_b64encode"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q073",
+     "question": "print the stack trace of the current exception",
+     "top3": [
+      "traceback.print_stack",
+      "traceback.print_exception",
+      "traceback.format_exception"
+     ],
+     "recall@5": 0.3333333333333333,
+     "recall@10": 0.3333333333333333,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.2960819109658652
+    },
+    {
+     "qid": "q075",
+     "question": "write a context manager using a generator function",
+     "top3": [
+      "contextlib.AbstractContextManager",
+      "contextlib.AbstractAsyncContextManager",
+      "contextlib.nullcontext"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q077",
+     "question": "convert a dataclass instance into a dictionary",
+     "top3": [
+      "dataclasses.asdict",
+      "dataclasses.FrozenInstanceError",
+      "dataclasses.fields"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q079",
+     "question": "handle Ctrl+C or a termination signal",
+     "top3": [
+      "os.WIFSIGNALED",
+      "os.WTERMSIG",
+      "os.ttyname"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    }
+   ]
+  },
+  {
+   "mode": "dense",
+   "latency_ms": 1.2655971499995644,
+   "recall@5": 0.4604166666666667,
+   "recall@10": 0.6333333333333333,
+   "hit@1": 0.325,
+   "hit@5": 0.575,
+   "mrr@10": 0.45083333333333336,
+   "ndcg@10": 0.4567261407986182,
+   "per_question": [
+    {
+     "qid": "q001",
+     "question": "How do I pretty-print JSON with indentation?",
+     "top3": [
+      "json",
+      "json.JSONEncoder.encode",
+      "json.JSONDecoder.raw_decode"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.16666666666666666,
+     "ndcg@10": 0.4227898344066503
+    },
+    {
+     "qid": "q003",
+     "question": "create a directory and all missing parent directories",
+     "top3": [
+      "pathlib.Path.mkdir",
+      "os.renames",
+      "pathlib.Path.rmdir"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.8772153153380493
+    },
+    {
+     "qid": "q005",
+     "question": "read an entire text file into a string with pathlib",
+     "top3": [
+      "pathlib.Path.read_text",
+      "pathlib.Path.write_text",
+      "textwrap.TextWrapper.fill"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q007",
+     "question": "copy a file while preserving its metadata like modification time",
+     "top3": [
+      "collections.defaultdict.copy",
+      "shutil.copyfileobj",
+      "collections.Counter.copy"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q009",
+     "question": "kill a subprocess if it takes too long",
+     "top3": [
+      "subprocess.Popen.kill",
+      "asyncio.SubprocessTransport.kill",
+      "asyncio.SubprocessTransport.get_returncode"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q011",
+     "question": "join path components in an OS independent way",
+     "top3": [
+      "os.path.join",
+      "os.path.normpath",
+      "os.path.basename"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q013",
+     "question": "split a filename into name and extension",
+     "top3": [
+      "logging.handlers.BaseRotatingHandler.rotation_filename",
+      "os.path.splitext",
+      "shutil.unpack_archive"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.6309297535714575
+    },
+    {
+     "qid": "q015",
+     "question": "dictionary that gives a default value for missing keys",
+     "top3": [
+      "collections.OrderedDict.setdefault",
+      "weakref.WeakValueDictionary.get",
+      "weakref.WeakKeyDictionary.get"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q017",
+     "question": "get the n most frequent elements",
+     "top3": [
+      "collections.Counter.most_common",
+      "collections.Counter.elements",
+      "collections.Counter"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.6131471927654584
+    },
+    {
+     "qid": "q019",
+     "question": "fix some arguments of a function to create a new callable",
+     "top3": [
+      "functools.partial",
+      "sqlite3.Connection.create_function",
+      "tempfile.mktemp"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q021",
+     "question": "all possible orderings of a list",
+     "top3": [
+      "collections.OrderedDict",
+      "collections.UserList.reverse",
+      "random.shuffle"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q023",
+     "question": "convert a string into a datetime using a format",
+     "top3": [
+      "datetime.datetime.strptime",
+      "datetime.datetime.fromisoformat",
+      "datetime.time.strftime"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q025",
+     "question": "get the current time in UTC with timezone",
+     "top3": [
+      "datetime.datetime.now",
+      "datetime.timezone.fromutc",
+      "datetime.datetime.astimezone"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.6131471927654584
+    },
+    {
+     "qid": "q027",
+     "question": "sleep for a few seconds",
+     "top3": [
+      "time.sleep",
+      "signal.alarm",
+      "asyncio.sleep"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q029",
+     "question": "replace all matches of a regular expression",
+     "top3": [
+      "re.Pattern",
+      "fnmatch",
+      "re.purge"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q031",
+     "question": "compile a regular expression for reuse",
+     "top3": [
+      "re.Pattern",
+      "re.compile",
+      "fnmatch"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.6309297535714575
+    },
+    {
+     "qid": "q033",
+     "question": "pick a random element from a list",
+     "top3": [
+      "random.Random.shuffle",
+      "random.shuffle",
+      "random.random"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.2,
+     "ndcg@10": 0.38685280723454163
+    },
+    {
+     "qid": "q035",
+     "question": "compute the SHA-256 hash of some bytes",
+     "top3": [
+      "hashlib.sha3_512",
+      "hashlib.sha3_224",
+      "hashlib.sha3_384"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.5,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.125,
+     "ndcg@10": 0.19342640361727081
+    },
+    {
+     "qid": "q037",
+     "question": "encode binary data as base64 text",
+     "top3": [
+      "base64.encodebytes",
+      "base64",
+      "base64.decodebytes"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.7977228895450266
+    },
+    {
+     "qid": "q039",
+     "question": "mean and median of a list of numbers",
+     "top3": [
+      "statistics.median",
+      "statistics.median_high",
+      "statistics.median_low"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.6131471927654584
+    },
+    {
+     "qid": "q041",
+     "question": "check if two floats are approximately equal",
+     "top3": [
+      "enum.verify",
+      "enum.EnumCheck",
+      "math.fsum"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.16666666666666666,
+     "ndcg@10": 0.3562071871080222
+    },
+    {
+     "qid": "q043",
+     "question": "priority queue: push and pop the smallest item",
+     "top3": [
+      "heapq",
+      "heapq.heappush",
+      "heapq.heappushpop"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.6509209298071326
+    },
+    {
+     "qid": "q045",
+     "question": "read rows from a CSV file",
+     "top3": [
+      "csv.Sniffer",
+      "csv.unix_dialect",
+      "csv.excel"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.16666666666666666,
+     "ndcg@10": 0.3562071871080222
+    },
+    {
+     "qid": "q047",
+     "question": "parse command line arguments and flags",
+     "top3": [
+      "argparse.ArgumentTypeError",
+      "argparse.Action",
+      "argparse.BooleanOptionalAction"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q049",
+     "question": "rotate log files when they get too big",
+     "top3": [
+      "logging.handlers.BaseRotatingHandler",
+      "logging.handlers.RotatingFileHandler.doRollover",
+      "logging.handlers.RotatingFileHandler.shouldRollover"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.16666666666666666,
+     "ndcg@10": 0.3562071871080222
+    },
+    {
+     "qid": "q051",
+     "question": "prevent two threads from modifying shared data at the same time",
+     "top3": [
+      "time.thread_time",
+      "threading.ThreadError",
+      "time.thread_time_ns"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q053",
+     "question": "run many tasks in parallel with a pool of worker threads",
+     "top3": [
+      "threading.ThreadError",
+      "threading.excepthook",
+      "asyncio._unregister_task"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q055",
+     "question": "cancel an async operation if it takes longer than a timeout",
+     "top3": [
+      "asyncio.timeout",
+      "asyncio.wait_for",
+      "socket.SocketType.gettimeout"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q057",
+     "question": "create a temporary file that is deleted automatically",
+     "top3": [
+      "tempfile.mktemp",
+      "tempfile.NamedTemporaryFile",
+      "tempfile.TemporaryDirectory"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.6509209298071326
+    },
+    {
+     "qid": "q059",
+     "question": "compress data with gzip",
+     "top3": [
+      "gzip.decompress",
+      "gzip.compress",
+      "gzip.GzipFile.mtime"
+     ],
+     "recall@5": 0.3333333333333333,
+     "recall@10": 0.6666666666666666,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.4441228664487979
+    },
+    {
+     "qid": "q061",
+     "question": "serialize a Python object to bytes and load it back",
+     "top3": [
+      "pickle",
+      "pickle.load",
+      "pickle.loads"
+     ],
+     "recall@5": 0.75,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.7315682114753617
+    },
+    {
+     "qid": "q063",
+     "question": "show the differences between two lists of lines like a patch",
+     "top3": [
+      "difflib.Differ",
+      "difflib",
+      "difflib.Differ.compare"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.125,
+     "ndcg@10": 0.37800210039683896
+    },
+    {
+     "qid": "q065",
+     "question": "wrap long text to a fixed width",
+     "top3": [
+      "textwrap.TextWrapper.wrap",
+      "textwrap.TextWrapper.fill",
+      "textwrap.wrap"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "ndcg@10": 0.5706417189553201
+    },
+    {
+     "qid": "q067",
+     "question": "execute SQL queries on a local database file",
+     "top3": [
+      "sqlite3.Connection.execute",
+      "sqlite3.Connection.executemany",
+      "sqlite3.Cursor.execute"
+     ],
+     "recall@5": 0.6666666666666666,
+     "recall@10": 0.6666666666666666,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.7039180890341347
+    },
+    {
+     "qid": "q069",
+     "question": "percent-encode a string for use in a URL query",
+     "top3": [
+      "urllib.parse.urlencode",
+      "urllib.parse.urldefrag",
+      "urllib.parse.parse_qs"
+     ],
+     "recall@5": 0.3333333333333333,
+     "recall@10": 0.6666666666666666,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.6257049680303419
+    },
+    {
+     "qid": "q071",
+     "question": "download a web page with the standard library",
+     "top3": [
+      "random.normalvariate",
+      "random.Random.normalvariate",
+      "random.gauss"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q073",
+     "question": "print the stack trace of the current exception",
+     "top3": [
+      "traceback.print_stack",
+      "traceback",
+      "traceback.print_exception"
+     ],
+     "recall@5": 0.3333333333333333,
+     "recall@10": 0.3333333333333333,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "ndcg@10": 0.23463936301137822
+    },
+    {
+     "qid": "q075",
+     "question": "write a context manager using a generator function",
+     "top3": [
+      "contextlib.ContextDecorator",
+      "contextlib.AbstractAsyncContextManager",
+      "contextlib.AbstractContextManager"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q077",
+     "question": "convert a dataclass instance into a dictionary",
+     "top3": [
+      "dataclasses.fields",
+      "dataclasses.is_dataclass",
+      "dataclasses.FrozenInstanceError"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.25,
+     "ndcg@10": 0.43067655807339306
+    },
+    {
+     "qid": "q079",
+     "question": "handle Ctrl+C or a termination signal",
+     "top3": [
+      "signal.raise_signal",
+      "signal.pause",
+      "os.killpg"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    }
+   ]
+  },
+  {
+   "mode": "hybrid",
+   "latency_ms": 1.5639333750002038,
+   "recall@5": 0.5958333333333333,
+   "recall@10": 0.7208333333333333,
+   "hit@1": 0.325,
+   "hit@5": 0.75,
+   "mrr@10": 0.49861111111111106,
+   "ndcg@10": 0.5127577123600024,
+   "per_question": [
+    {
+     "qid": "q001",
+     "question": "How do I pretty-print JSON with indentation?",
+     "top3": [
+      "json",
+      "json.JSONEncoder.encode",
+      "json.dumps"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "ndcg@10": 0.5706417189553201
+    },
+    {
+     "qid": "q003",
+     "question": "create a directory and all missing parent directories",
+     "top3": [
+      "pathlib.Path.mkdir",
+      "tempfile.mkdtemp",
+      "pathlib.Path.unlink"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.8175295903539445
+    },
+    {
+     "qid": "q005",
+     "question": "read an entire text file into a string with pathlib",
+     "top3": [
+      "pathlib.Path.read_text",
+      "pathlib.Path.write_text",
+      "textwrap.TextWrapper.fill"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q007",
+     "question": "copy a file while preserving its metadata like modification time",
+     "top3": [
+      "shutil.copystat",
+      "shutil",
+      "shutil.copyfileobj"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.25,
+     "ndcg@10": 0.43067655807339306
+    },
+    {
+     "qid": "q009",
+     "question": "kill a subprocess if it takes too long",
+     "top3": [
+      "subprocess.Popen.kill",
+      "asyncio.SubprocessTransport.kill",
+      "subprocess.getstatusoutput"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q011",
+     "question": "join path components in an OS independent way",
+     "top3": [
+      "os.path.join",
+      "os.path.basename",
+      "os.path.dirname"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q013",
+     "question": "split a filename into name and extension",
+     "top3": [
+      "shutil.unpack_archive",
+      "os.path.splitext",
+      "logging.handlers.BaseRotatingHandler.rotation_filename"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.6309297535714575
+    },
+    {
+     "qid": "q015",
+     "question": "dictionary that gives a default value for missing keys",
+     "top3": [
+      "collections.OrderedDict.setdefault",
+      "weakref.WeakValueDictionary.get",
+      "weakref.WeakKeyDictionary.get"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q017",
+     "question": "get the n most frequent elements",
+     "top3": [
+      "collections.Counter.most_common",
+      "collections.Counter",
+      "collections.Counter.elements"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.6131471927654584
+    },
+    {
+     "qid": "q019",
+     "question": "fix some arguments of a function to create a new callable",
+     "top3": [
+      "sqlite3.Connection.create_function",
+      "tempfile.mktemp",
+      "functools.partial"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "ndcg@10": 0.5
+    },
+    {
+     "qid": "q021",
+     "question": "all possible orderings of a list",
+     "top3": [
+      "collections.OrderedDict",
+      "collections",
+      "difflib.get_close_matches"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q023",
+     "question": "convert a string into a datetime using a format",
+     "top3": [
+      "datetime.datetime.strptime",
+      "datetime.datetime.fromisoformat",
+      "datetime.time.fromisoformat"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q025",
+     "question": "get the current time in UTC with timezone",
+     "top3": [
+      "datetime.timezone.fromutc",
+      "time.tzset",
+      "datetime.datetime.now"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "ndcg@10": 0.3065735963827292
+    },
+    {
+     "qid": "q027",
+     "question": "sleep for a few seconds",
+     "top3": [
+      "time.sleep",
+      "asyncio.sleep",
+      "datetime.timedelta.total_seconds"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q029",
+     "question": "replace all matches of a regular expression",
+     "top3": [
+      "fnmatch",
+      "re.Pattern",
+      "re.purge"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q031",
+     "question": "compile a regular expression for reuse",
+     "top3": [
+      "re.compile",
+      "re.Pattern",
+      "fnmatch"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q033",
+     "question": "pick a random element from a list",
+     "top3": [
+      "random.Random.choices",
+      "random.Random.shuffle",
+      "random.choice"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "ndcg@10": 0.5
+    },
+    {
+     "qid": "q035",
+     "question": "compute the SHA-256 hash of some bytes",
+     "top3": [
+      "hashlib.sha3_256",
+      "hashlib.sha256",
+      "hashlib.sha3_384"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.38685280723454163
+    },
+    {
+     "qid": "q037",
+     "question": "encode binary data as base64 text",
+     "top3": [
+      "base64.encodebytes",
+      "base64",
+      "base64.encode"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.8175295903539445
+    },
+    {
+     "qid": "q039",
+     "question": "mean and median of a list of numbers",
+     "top3": [
+      "statistics.median",
+      "statistics",
+      "statistics.median_high"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.7903864795495061
+    },
+    {
+     "qid": "q041",
+     "question": "check if two floats are approximately equal",
+     "top3": [
+      "math.sumprod",
+      "enum.EnumCheck",
+      "enum.verify"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.125,
+     "ndcg@10": 0.31546487678572877
+    },
+    {
+     "qid": "q043",
+     "question": "priority queue: push and pop the smallest item",
+     "top3": [
+      "heapq",
+      "heapq.heappushpop",
+      "heapq.heappop"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "ndcg@10": 0.5249810332008933
+    },
+    {
+     "qid": "q045",
+     "question": "read rows from a CSV file",
+     "top3": [
+      "csv.Sniffer",
+      "csv.excel",
+      "csv.reader"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "ndcg@10": 0.5
+    },
+    {
+     "qid": "q047",
+     "question": "parse command line arguments and flags",
+     "top3": [
+      "argparse.Action",
+      "argparse",
+      "argparse.ArgumentTypeError"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.1111111111111111,
+     "ndcg@10": 0.3010299956639812
+    },
+    {
+     "qid": "q049",
+     "question": "rotate log files when they get too big",
+     "top3": [
+      "logging.handlers.RotatingFileHandler.doRollover",
+      "logging.handlers.BaseRotatingHandler",
+      "logging.handlers.RotatingFileHandler.shouldRollover"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.25,
+     "ndcg@10": 0.43067655807339306
+    },
+    {
+     "qid": "q051",
+     "question": "prevent two threads from modifying shared data at the same time",
+     "top3": [
+      "time.thread_time",
+      "time.thread_time_ns",
+      "statistics.correlation"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.25,
+     "ndcg@10": 0.2640681225725909
+    },
+    {
+     "qid": "q053",
+     "question": "run many tasks in parallel with a pool of worker threads",
+     "top3": [
+      "threading.excepthook",
+      "threading.ThreadError",
+      "concurrent.futures.ThreadPoolExecutor"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "ndcg@10": 0.5
+    },
+    {
+     "qid": "q055",
+     "question": "cancel an async operation if it takes longer than a timeout",
+     "top3": [
+      "asyncio.timeout",
+      "asyncio.wait_for",
+      "asyncio.timeout_at"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q057",
+     "question": "create a temporary file that is deleted automatically",
+     "top3": [
+      "tempfile.NamedTemporaryFile",
+      "tempfile.TemporaryDirectory",
+      "tempfile.TemporaryFile"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.9197207891481876
+    },
+    {
+     "qid": "q059",
+     "question": "compress data with gzip",
+     "top3": [
+      "gzip.compress",
+      "gzip.decompress",
+      "gzip"
+     ],
+     "recall@5": 0.6666666666666666,
+     "recall@10": 0.6666666666666666,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.6713860725233041
+    },
+    {
+     "qid": "q061",
+     "question": "serialize a Python object to bytes and load it back",
+     "top3": [
+      "pickle",
+      "pickle.loads",
+      "pickle.load"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.710675276578257
+    },
+    {
+     "qid": "q063",
+     "question": "show the differences between two lists of lines like a patch",
+     "top3": [
+      "difflib",
+      "difflib.Differ",
+      "difflib.Differ.compare"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.5,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.125,
+     "ndcg@10": 0.19342640361727081
+    },
+    {
+     "qid": "q065",
+     "question": "wrap long text to a fixed width",
+     "top3": [
+      "textwrap.TextWrapper.wrap",
+      "textwrap.wrap",
+      "textwrap.TextWrapper"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.6240505200038379
+    },
+    {
+     "qid": "q067",
+     "question": "execute SQL queries on a local database file",
+     "top3": [
+      "sqlite3.Connection.execute",
+      "sqlite3.Cursor.execute",
+      "sqlite3.Connection.executemany"
+     ],
+     "recall@5": 0.6666666666666666,
+     "recall@10": 0.6666666666666666,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.7653606369886217
+    },
+    {
+     "qid": "q069",
+     "question": "percent-encode a string for use in a URL query",
+     "top3": [
+      "urllib.parse.parse_qs",
+      "urllib.parse.urlencode",
+      "urllib.parse.parse_qsl"
+     ],
+     "recall@5": 0.6666666666666666,
+     "recall@10": 0.6666666666666666,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.49818925746641285
+    },
+    {
+     "qid": "q071",
+     "question": "download a web page with the standard library",
+     "top3": [
+      "statistics.NormalDist.zscore",
+      "random.normalvariate",
+      "base64.standard_b64encode"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q073",
+     "question": "print the stack trace of the current exception",
+     "top3": [
+      "traceback.print_stack",
+      "traceback.print_exception",
+      "traceback"
+     ],
+     "recall@5": 0.3333333333333333,
+     "recall@10": 0.3333333333333333,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.2960819109658652
+    },
+    {
+     "qid": "q075",
+     "question": "write a context manager using a generator function",
+     "top3": [
+      "contextlib.AbstractContextManager",
+      "contextlib.AbstractAsyncContextManager",
+      "contextlib.ContextDecorator"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q077",
+     "question": "convert a dataclass instance into a dictionary",
+     "top3": [
+      "dataclasses.fields",
+      "dataclasses.asdict",
+      "dataclasses.FrozenInstanceError"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.6309297535714575
+    },
+    {
+     "qid": "q079",
+     "question": "handle Ctrl+C or a termination signal",
+     "top3": [
+      "signal.raise_signal",
+      "os.WIFSIGNALED",
+      "os.WTERMSIG"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    }
+   ]
+  },
+  {
+   "mode": "hybrid+rerank",
+   "latency_ms": 2.4347621000003983,
+   "recall@5": 0.6020833333333333,
+   "recall@10": 0.7416666666666667,
+   "hit@1": 0.35,
+   "hit@5": 0.775,
+   "mrr@10": 0.5333630952380952,
+   "ndcg@10": 0.5378685078654404,
+   "per_question": [
+    {
+     "qid": "q001",
+     "question": "How do I pretty-print JSON with indentation?",
+     "top3": [
+      "json",
+      "json.dumps",
+      "json.dump"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.6934264036172708
+    },
+    {
+     "qid": "q003",
+     "question": "create a directory and all missing parent directories",
+     "top3": [
+      "pathlib.Path.mkdir",
+      "zipfile.Path",
+      "pathlib.Path.unlink"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.8175295903539445
+    },
+    {
+     "qid": "q005",
+     "question": "read an entire text file into a string with pathlib",
+     "top3": [
+      "pathlib.Path.read_text",
+      "zipfile.Path",
+      "pathlib.Path.write_text"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q007",
+     "question": "copy a file while preserving its metadata like modification time",
+     "top3": [
+      "shutil.copystat",
+      "shutil",
+      "shutil.copy2"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "ndcg@10": 0.5
+    },
+    {
+     "qid": "q009",
+     "question": "kill a subprocess if it takes too long",
+     "top3": [
+      "subprocess.run",
+      "http.client.LineTooLong",
+      "subprocess.Popen.kill"
+     ],
+     "recall@5": 0.3333333333333333,
+     "recall@10": 0.3333333333333333,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.46927872602275644
+    },
+    {
+     "qid": "q011",
+     "question": "join path components in an OS independent way",
+     "top3": [
+      "os.path.join",
+      "os",
+      "os.path.basename"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q013",
+     "question": "split a filename into name and extension",
+     "top3": [
+      "shutil.unpack_archive",
+      "os.path.splitext",
+      "os"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.6309297535714575
+    },
+    {
+     "qid": "q015",
+     "question": "dictionary that gives a default value for missing keys",
+     "top3": [
+      "collections.OrderedDict.setdefault",
+      "weakref.WeakValueDictionary.get",
+      "json.dumps"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q017",
+     "question": "get the n most frequent elements",
+     "top3": [
+      "collections.Counter.most_common",
+      "statistics.multimode",
+      "collections.Counter"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.6131471927654584
+    },
+    {
+     "qid": "q019",
+     "question": "fix some arguments of a function to create a new callable",
+     "top3": [
+      "sqlite3.Connection.create_function",
+      "functools.partial",
+      "tempfile.mkdtemp"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.6309297535714575
+    },
+    {
+     "qid": "q021",
+     "question": "all possible orderings of a list",
+     "top3": [
+      "random.sample",
+      "random.Random.sample",
+      "difflib.get_close_matches"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q023",
+     "question": "convert a string into a datetime using a format",
+     "top3": [
+      "datetime.datetime.strptime",
+      "datetime.datetime.fromisoformat",
+      "datetime.time.fromisoformat"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q025",
+     "question": "get the current time in UTC with timezone",
+     "top3": [
+      "datetime.timezone.fromutc",
+      "datetime.datetime.now",
+      "time.tzset"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.38685280723454163
+    },
+    {
+     "qid": "q027",
+     "question": "sleep for a few seconds",
+     "top3": [
+      "time.sleep",
+      "asyncio.sleep",
+      "sqlite3.Connection.backup"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q029",
+     "question": "replace all matches of a regular expression",
+     "top3": [
+      "fnmatch",
+      "re",
+      "glob.translate"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.1,
+     "ndcg@10": 0.2890648263178879
+    },
+    {
+     "qid": "q031",
+     "question": "compile a regular expression for reuse",
+     "top3": [
+      "re.compile",
+      "re.Pattern",
+      "fnmatch"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q033",
+     "question": "pick a random element from a list",
+     "top3": [
+      "random",
+      "random.Random.choices",
+      "random.choices"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.125,
+     "ndcg@10": 0.31546487678572877
+    },
+    {
+     "qid": "q035",
+     "question": "compute the SHA-256 hash of some bytes",
+     "top3": [
+      "hashlib",
+      "hashlib.sha3_256",
+      "uuid"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.25,
+     "ndcg@10": 0.2640681225725909
+    },
+    {
+     "qid": "q037",
+     "question": "encode binary data as base64 text",
+     "top3": [
+      "base64.encodebytes",
+      "base64.encode",
+      "base64"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.7903864795495061
+    },
+    {
+     "qid": "q039",
+     "question": "mean and median of a list of numbers",
+     "top3": [
+      "statistics",
+      "asyncio.Task.get_stack",
+      "statistics.median"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "ndcg@10": 0.3065735963827292
+    },
+    {
+     "qid": "q041",
+     "question": "check if two floats are approximately equal",
+     "top3": [
+      "math.sumprod",
+      "statistics",
+      "difflib.SequenceMatcher"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.14285714285714285,
+     "ndcg@10": 0.3333333333333333
+    },
+    {
+     "qid": "q043",
+     "question": "priority queue: push and pop the smallest item",
+     "top3": [
+      "heapq",
+      "heapq.heappushpop",
+      "heapq.heappop"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "ndcg@10": 0.5437713091520254
+    },
+    {
+     "qid": "q045",
+     "question": "read rows from a CSV file",
+     "top3": [
+      "csv",
+      "csv.reader",
+      "logging.Logger"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.6309297535714575
+    },
+    {
+     "qid": "q047",
+     "question": "parse command line arguments and flags",
+     "top3": [
+      "argparse",
+      "argparse.Action",
+      "argparse.BooleanOptionalAction"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.2,
+     "ndcg@10": 0.38685280723454163
+    },
+    {
+     "qid": "q049",
+     "question": "rotate log files when they get too big",
+     "top3": [
+      "logging.handlers.RotatingFileHandler.doRollover",
+      "logging.handlers.BaseRotatingHandler",
+      "logging.handlers.RotatingFileHandler"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "ndcg@10": 0.5
+    },
+    {
+     "qid": "q051",
+     "question": "prevent two threads from modifying shared data at the same time",
+     "top3": [
+      "secrets.compare_digest",
+      "threading.RLock",
+      "time.thread_time"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 0.5,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.38685280723454163
+    },
+    {
+     "qid": "q053",
+     "question": "run many tasks in parallel with a pool of worker threads",
+     "top3": [
+      "concurrent.futures.ThreadPoolExecutor",
+      "concurrent.futures.ProcessPoolExecutor",
+      "concurrent.futures.ThreadPoolExecutor.shutdown"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q055",
+     "question": "cancel an async operation if it takes longer than a timeout",
+     "top3": [
+      "asyncio.timeout",
+      "asyncio.timeout_at",
+      "asyncio.wait_for"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.9197207891481876
+    },
+    {
+     "qid": "q057",
+     "question": "create a temporary file that is deleted automatically",
+     "top3": [
+      "tempfile.NamedTemporaryFile",
+      "tempfile.TemporaryDirectory",
+      "tempfile.mkstemp"
+     ],
+     "recall@5": 0.5,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.8315546295836225
+    },
+    {
+     "qid": "q059",
+     "question": "compress data with gzip",
+     "top3": [
+      "gzip.compress",
+      "gzip.decompress",
+      "zlib.compressobj"
+     ],
+     "recall@5": 0.3333333333333333,
+     "recall@10": 0.6666666666666666,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 0.6364391809889587
+    },
+    {
+     "qid": "q061",
+     "question": "serialize a Python object to bytes and load it back",
+     "top3": [
+      "pickle",
+      "pickle.loads",
+      "pickle.load"
+     ],
+     "recall@5": 0.75,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.7486761295186739
+    },
+    {
+     "qid": "q063",
+     "question": "show the differences between two lists of lines like a patch",
+     "top3": [
+      "difflib",
+      "difflib.Differ",
+      "difflib.SequenceMatcher"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.5,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.1,
+     "ndcg@10": 0.17723928678404774
+    },
+    {
+     "qid": "q065",
+     "question": "wrap long text to a fixed width",
+     "top3": [
+      "textwrap.TextWrapper",
+      "textwrap.TextWrapper.wrap",
+      "io.open"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.25,
+     "ndcg@10": 0.5012658353418871
+    },
+    {
+     "qid": "q067",
+     "question": "execute SQL queries on a local database file",
+     "top3": [
+      "sqlite3",
+      "platform.architecture",
+      "sqlite3.Connection.execute"
+     ],
+     "recall@5": 0.6666666666666666,
+     "recall@10": 0.6666666666666666,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.3333333333333333,
+     "ndcg@10": 0.41618115554873086
+    },
+    {
+     "qid": "q069",
+     "question": "percent-encode a string for use in a URL query",
+     "top3": [
+      "urllib.parse.parse_qs",
+      "urllib.parse.urlencode",
+      "urllib.parse.parse_qsl"
+     ],
+     "recall@5": 0.6666666666666666,
+     "recall@10": 0.6666666666666666,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.49818925746641285
+    },
+    {
+     "qid": "q071",
+     "question": "download a web page with the standard library",
+     "top3": [
+      "time.tzset",
+      "random.normalvariate",
+      "json"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q073",
+     "question": "print the stack trace of the current exception",
+     "top3": [
+      "traceback.print_stack",
+      "traceback.print_exception",
+      "traceback.format_exception"
+     ],
+     "recall@5": 0.3333333333333333,
+     "recall@10": 0.3333333333333333,
+     "hit@1": 0.0,
+     "hit@5": 1.0,
+     "mrr@10": 0.5,
+     "ndcg@10": 0.2960819109658652
+    },
+    {
+     "qid": "q075",
+     "question": "write a context manager using a generator function",
+     "top3": [
+      "asyncio.Runner",
+      "contextlib.aclosing",
+      "contextlib.AbstractContextManager"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    },
+    {
+     "qid": "q077",
+     "question": "convert a dataclass instance into a dictionary",
+     "top3": [
+      "dataclasses.asdict",
+      "logging.makeLogRecord",
+      "dataclasses.fields"
+     ],
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "hit@1": 1.0,
+     "hit@5": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    {
+     "qid": "q079",
+     "question": "handle Ctrl+C or a termination signal",
+     "top3": [
+      "os.WIFSIGNALED",
+      "os.WTERMSIG",
+      "os.ttyname"
+     ],
+     "recall@5": 0.0,
+     "recall@10": 0.0,
+     "hit@1": 0.0,
+     "hit@5": 0.0,
+     "mrr@10": 0.0,
+     "ndcg@10": 0.0
+    }
+   ]
+  }
+ ]
+}
